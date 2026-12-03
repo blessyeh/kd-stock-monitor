@@ -190,5 +190,53 @@
       "margin_5d_pct": -1.16,
       "pattern": "大盤上漲"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "facets": {
+      "margin": {
+        "available": true,
+        "score": 41.2,
+        "inputs": {
+          "m5_pct": 0.94,
+          "m20_pct": null,
+          "taiex_5d_pct": 14.21
+        }
+      },
+      "institutional": {
+        "available": false,
+        "reason": "insufficient foreign_net/market_turnover_amount history (need 5 days)"
+      },
+      "futures": {
+        "available": true,
+        "score": 95.0,
+        "inputs": {
+          "short_ratio_pct": 88.16,
+          "delta_net_short_5d": null
+        },
+        "divergence": null
+      },
+      "fx": {
+        "available": false,
+        "reason": "insufficient usdtwd_cbc history (need 6 days)"
+      },
+      "leaders": {
+        "available": true,
+        "score": 18.3,
+        "inputs": {
+          "tsmc_return5_pct": 7.93,
+          "etf0050_return5_pct": 6.84,
+          "tsmc_foreign_net_5d_lots": -680
+        }
+      }
+    },
+    "coverage_pct": 60.0,
+    "available": false,
+    "status": "coverage_too_low",
+    "margin_deleverage_vs_index": {
+      "taiex_5d_pct": 14.21,
+      "margin_5d_pct": 0.94,
+      "pattern": "大盤上漲"
+    }
   }
 ]
