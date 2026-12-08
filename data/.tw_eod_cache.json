@@ -1,99 +1,99 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-08",
   "tw_chip_indicators": {
     "foreign_net": {
-      "value": 343.77,
+      "value": -249.46,
       "unit": "億元",
-      "date": "2026-12-03"
+      "date": "2026-12-08"
     },
     "trust_net": {
-      "value": 92.32,
+      "value": -50.83,
       "unit": "億元",
-      "date": "2026-12-03"
+      "date": "2026-12-08"
     },
     "margin_balance": {
-      "value": 8595094.0,
-      "change": -31290.0,
-      "change_pct": -0.36,
+      "value": 8485079.0,
+      "change": 14316.0,
+      "change_pct": 0.17,
       "unit": "張",
-      "date": "2026-12-03"
+      "date": "2026-12-08"
     },
     "margin_balance_amount": {
-      "value": 4378.92,
-      "change": 37.12,
-      "change_pct": 0.86,
+      "value": 4290.95,
+      "change": 14.54,
+      "change_pct": 0.34,
       "unit": "億元",
-      "date": "2026-12-03"
+      "date": "2026-12-08"
     },
     "short_balance": {
-      "value": 206446.0,
-      "change": 4126.0,
-      "change_pct": 2.04,
+      "value": 187338.0,
+      "change": -13839.0,
+      "change_pct": -6.88,
       "unit": "張",
-      "date": "2026-12-03"
+      "date": "2026-12-08"
     },
     "margin_short_ratio": {
-      "value": 2.4,
-      "change": 0.06,
-      "change_pct": 2.41,
+      "value": 2.21,
+      "change": -0.17,
+      "change_pct": -7.04,
       "unit": "%"
     },
     "usdtwd": {
-      "value": 32.948,
-      "change": 0.047,
-      "change_pct": 0.14
+      "value": 32.93,
+      "change": -0.11,
+      "change_pct": -0.33
     },
     "dealer_self_net": {
-      "value": 42.22,
+      "value": 10.0,
       "unit": "億元",
-      "date": "2026-12-03"
+      "date": "2026-12-08"
     },
     "dealer_hedge_net": {
-      "value": 30.08,
+      "value": 8.16,
       "unit": "億元",
-      "date": "2026-12-03"
+      "date": "2026-12-08"
     },
     "institutional_total_net": {
-      "value": 508.39,
+      "value": -282.13,
       "unit": "億元",
-      "date": "2026-12-03"
+      "date": "2026-12-08"
     },
     "foreign_futures_net": {
-      "value": -106688,
+      "value": -97085,
       "unit": "口",
-      "date": "2026-12-03"
+      "date": "2026-12-08"
     },
     "foreign_futures_net_taifex": {
-      "value": -108075.0,
+      "value": -96978.0,
       "unit": "口",
-      "date": "2026-12-02",
-      "long_oi": 7260.0,
-      "short_oi": 115335.0
+      "date": "2026-12-07",
+      "long_oi": 9745.0,
+      "short_oi": 106723.0
     },
     "put_call_ratio": {
-      "value": 71.83,
+      "value": 50.57,
       "unit": "%",
-      "date": "2026-12-03"
+      "date": "2026-12-08"
     },
     "usdtwd_cbc": {
-      "value": 32.946,
-      "date": "2026-12-03",
+      "value": 32.979,
+      "date": "2026-12-08",
       "unit": "元",
       "rate_type": "interbank_closing",
       "source": "CBC_TAIPEI_FOREX"
     },
     "market_turnover_amount": {
-      "value": 7834.12,
+      "value": 6299.35,
       "unit": "億元",
-      "date": "2026-12-03"
+      "date": "2026-12-08"
     },
     "night_session": {
-      "close": 41394.0,
-      "prev_close": 41159.0,
-      "gap": 235.0,
-      "gap_pct": 0.57,
-      "date": "2026-12-03",
-      "prev_date": "2026-12-02",
+      "close": 38534.0,
+      "prev_close": 38887.0,
+      "gap": -353.0,
+      "gap_pct": -0.91,
+      "date": "2026-12-08",
+      "prev_date": "2026-12-07",
       "fetched_at": null,
       "source": "FINMIND_EOD_RETROSPECTIVE"
     }
@@ -274,24 +274,6 @@
     }
   ],
   "tsmc_valuation": [
-    {
-      "date": "2023-11-29",
-      "per": 16.62,
-      "pbr": 4.45,
-      "dividend_yield": 1.92
-    },
-    {
-      "date": "2023-11-30",
-      "per": 16.71,
-      "pbr": 4.47,
-      "dividend_yield": 1.91
-    },
-    {
-      "date": "2023-12-01",
-      "per": 16.76,
-      "pbr": 4.48,
-      "dividend_yield": 1.9
-    },
     {
       "date": "2023-12-04",
       "per": 16.62,
@@ -4653,20 +4635,38 @@
       "per": 23.56,
       "pbr": 8.58,
       "dividend_yield": 0.95
+    },
+    {
+      "date": "2026-12-04",
+      "per": 23.0,
+      "pbr": 8.38,
+      "dividend_yield": 0.97
+    },
+    {
+      "date": "2026-12-07",
+      "per": 21.78,
+      "pbr": 7.93,
+      "dividend_yield": 1.03
+    },
+    {
+      "date": "2026-12-08",
+      "per": 21.68,
+      "pbr": 7.89,
+      "dividend_yield": 1.03
     }
   ],
   "tsmc_peer_valuation": [
     {
       "symbol": "2303",
       "name": "聯電(UMC，晶圓代工同業)",
-      "per": 13.99,
-      "date": "2026-12-03"
+      "per": 13.13,
+      "date": "2026-12-08"
     },
     {
       "symbol": "2454",
       "name": "聯發科(MediaTek，IC設計，非晶圓代工同業)",
-      "per": 64.26,
-      "date": "2026-12-03"
+      "per": 60.72,
+      "date": "2026-12-08"
     }
   ],
   "tsmc_official_guidance": null,
@@ -4836,24 +4836,6 @@
         }
       ],
       "valuation": [
-        {
-          "date": "2023-11-29",
-          "per": 8.25,
-          "pbr": 1.32,
-          "dividend_yield": 3.66
-        },
-        {
-          "date": "2023-11-30",
-          "per": 8.11,
-          "pbr": 1.3,
-          "dividend_yield": 3.72
-        },
-        {
-          "date": "2023-12-01",
-          "per": 8.2,
-          "pbr": 1.31,
-          "dividend_yield": 3.68
-        },
         {
           "date": "2023-12-04",
           "per": 8.15,
@@ -9215,14 +9197,32 @@
           "per": 7.08,
           "pbr": 1.95,
           "dividend_yield": 4.71
+        },
+        {
+          "date": "2026-12-04",
+          "per": 7.03,
+          "pbr": 1.94,
+          "dividend_yield": 4.74
+        },
+        {
+          "date": "2026-12-07",
+          "per": 6.87,
+          "pbr": 1.9,
+          "dividend_yield": 4.85
+        },
+        {
+          "date": "2026-12-08",
+          "per": 6.83,
+          "pbr": 1.88,
+          "dividend_yield": 4.88
         }
       ],
       "peer_valuation": [
         {
           "symbol": "2851",
           "name": "中再保(產物再保險同業)",
-          "per": 4.04,
-          "date": "2026-12-03"
+          "per": 4.03,
+          "date": "2026-12-08"
         }
       ]
     },
@@ -9403,24 +9403,6 @@
         }
       ],
       "valuation": [
-        {
-          "date": "2023-11-29",
-          "per": 20.44,
-          "pbr": 4.53,
-          "dividend_yield": 4.18
-        },
-        {
-          "date": "2023-11-30",
-          "per": 20.44,
-          "pbr": 4.53,
-          "dividend_yield": 4.18
-        },
-        {
-          "date": "2023-12-01",
-          "per": 20.51,
-          "pbr": 4.55,
-          "dividend_yield": 4.17
-        },
         {
           "date": "2023-12-04",
           "per": 20.44,
@@ -13782,6 +13764,24 @@
           "per": 15.84,
           "pbr": 4.38,
           "dividend_yield": 4.35
+        },
+        {
+          "date": "2026-12-04",
+          "per": 15.84,
+          "pbr": 4.38,
+          "dividend_yield": 4.35
+        },
+        {
+          "date": "2026-12-07",
+          "per": 15.79,
+          "pbr": 4.36,
+          "dividend_yield": 4.36
+        },
+        {
+          "date": "2026-12-08",
+          "per": 15.89,
+          "pbr": 4.39,
+          "dividend_yield": 4.34
         }
       ],
       "peer_valuation": [
@@ -13789,686 +13789,686 @@
           "symbol": "1225",
           "name": "福懋油(食用油加工同業)",
           "per": 0.0,
-          "date": "2026-12-03"
+          "date": "2026-12-08"
         }
       ]
     }
   },
   "institutional_by_symbol": {
     "00403A.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 57877799,
-      "foreign_net_prev": 23247190,
+      "date": "2026-12-08",
+      "foreign_net": -1797749,
+      "foreign_net_prev": -60624235,
       "trust_net": 0,
-      "dealer_net": 10545380,
-      "foreign_net_3d": 113646594,
-      "foreign_net_5d": 203019448
+      "dealer_net": -2036313,
+      "foreign_net_3d": -54466625,
+      "foreign_net_5d": 26658364
     },
     "2850.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -77000,
-      "foreign_net_prev": 62586,
-      "trust_net": 0,
-      "dealer_net": 1000,
-      "foreign_net_3d": -7830,
-      "foreign_net_5d": 61984
-    },
-    "1232.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 76867,
-      "foreign_net_prev": 55686,
+      "date": "2026-12-08",
+      "foreign_net": -30000,
+      "foreign_net_prev": -159000,
       "trust_net": 0,
       "dealer_net": 0,
-      "foreign_net_3d": 143452,
-      "foreign_net_5d": 133714
+      "foreign_net_3d": -250000,
+      "foreign_net_5d": -264414
+    },
+    "1232.TW": {
+      "date": "2026-12-08",
+      "foreign_net": 92039,
+      "foreign_net_prev": 114512,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "foreign_net_3d": 281987,
+      "foreign_net_5d": 414540
     },
     "0050.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 14721555,
-      "foreign_net_prev": -623015,
-      "trust_net": 3480000,
-      "dealer_net": 10950339,
-      "foreign_net_3d": 36591193,
-      "foreign_net_5d": 90718407
+      "date": "2026-12-08",
+      "foreign_net": -21569556,
+      "foreign_net_prev": -56982368,
+      "trust_net": 1600000,
+      "dealer_net": -32987184,
+      "foreign_net_3d": -93508381,
+      "foreign_net_5d": -79409841
     },
     "0056.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 2368600,
-      "foreign_net_prev": -2372459,
-      "trust_net": 0,
-      "dealer_net": -2014240,
-      "foreign_net_3d": -2330741,
-      "foreign_net_5d": -4745975
+      "date": "2026-12-08",
+      "foreign_net": 7800003,
+      "foreign_net_prev": -1759381,
+      "trust_net": -11850000,
+      "dealer_net": -11999175,
+      "foreign_net_3d": 1925879,
+      "foreign_net_5d": 1922020
     },
     "006208.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 33580,
-      "foreign_net_prev": -413851,
-      "trust_net": -145000,
-      "dealer_net": 70789,
-      "foreign_net_3d": 216177,
-      "foreign_net_5d": 382335
+      "date": "2026-12-08",
+      "foreign_net": -138859,
+      "foreign_net_prev": -1084638,
+      "trust_net": 0,
+      "dealer_net": -1860894,
+      "foreign_net_3d": -1919967,
+      "foreign_net_5d": -2300238
     },
     "00631L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 24453600,
-      "foreign_net_prev": 25683618,
+      "date": "2026-12-08",
+      "foreign_net": -34186461,
+      "foreign_net_prev": -23285384,
       "trust_net": 0,
-      "dealer_net": 41700658,
-      "foreign_net_3d": 39636498,
-      "foreign_net_5d": 61072068
+      "dealer_net": -22477352,
+      "foreign_net_3d": -35789781,
+      "foreign_net_5d": 14347437
     },
     "00635U.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 94113,
-      "foreign_net_prev": -373721,
+      "date": "2026-12-08",
+      "foreign_net": -75950,
+      "foreign_net_prev": 21213,
       "trust_net": 0,
-      "dealer_net": 1032909,
-      "foreign_net_3d": -103421,
-      "foreign_net_5d": -336330
+      "dealer_net": -402164,
+      "foreign_net_3d": -36437,
+      "foreign_net_5d": -316045
     },
     "00637L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -137000,
-      "foreign_net_prev": 211000,
+      "date": "2026-12-08",
+      "foreign_net": 1294000,
+      "foreign_net_prev": 285000,
       "trust_net": 0,
-      "dealer_net": 223054,
-      "foreign_net_3d": -843000,
-      "foreign_net_5d": -1579000
+      "dealer_net": -1618637,
+      "foreign_net_3d": 1806000,
+      "foreign_net_5d": 1880000
     },
     "00640L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -2000,
-      "foreign_net_prev": -1000,
+      "date": "2026-12-08",
+      "foreign_net": 0,
+      "foreign_net_prev": 8000,
       "trust_net": 0,
-      "dealer_net": 23244,
-      "foreign_net_3d": -4000,
-      "foreign_net_5d": -7000
+      "dealer_net": -5034,
+      "foreign_net_3d": 8000,
+      "foreign_net_5d": 5000
     },
     "00645.TW": {
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "foreign_net": 0,
-      "foreign_net_prev": -21000,
+      "foreign_net_prev": -54984,
       "trust_net": 0,
-      "dealer_net": 72951,
-      "foreign_net_3d": -6000,
-      "foreign_net_5d": -8980
+      "dealer_net": 20878,
+      "foreign_net_3d": -24984,
+      "foreign_net_5d": -45984
     },
     "00646.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 20255,
-      "foreign_net_prev": -35420,
-      "trust_net": 250000,
-      "dealer_net": -3558582,
-      "foreign_net_3d": 5587,
-      "foreign_net_5d": -249
+      "date": "2026-12-08",
+      "foreign_net": 15278,
+      "foreign_net_prev": 8808,
+      "trust_net": 135000,
+      "dealer_net": -893855,
+      "foreign_net_3d": 9130,
+      "foreign_net_5d": -6035
     },
     "00647L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -1000,
-      "foreign_net_prev": -2000,
+      "date": "2026-12-08",
+      "foreign_net": 0,
+      "foreign_net_prev": 0,
       "trust_net": 0,
-      "dealer_net": -10466,
-      "foreign_net_3d": -3000,
+      "dealer_net": 5885,
+      "foreign_net_3d": 0,
       "foreign_net_5d": -3000
     },
     "00652.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -6000,
-      "foreign_net_prev": 0,
+      "date": "2026-12-08",
+      "foreign_net": 16000,
+      "foreign_net_prev": 85999,
       "trust_net": 0,
-      "dealer_net": 164369,
-      "foreign_net_3d": -6000,
-      "foreign_net_5d": 41011
+      "dealer_net": 216171,
+      "foreign_net_3d": 143999,
+      "foreign_net_5d": 137999
     },
     "00653L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 57000,
-      "foreign_net_prev": 15000,
+      "date": "2026-12-08",
+      "foreign_net": 121000,
+      "foreign_net_prev": 73000,
       "trust_net": 0,
-      "dealer_net": 514,
-      "foreign_net_3d": 153000,
-      "foreign_net_5d": 311995
+      "dealer_net": -16603,
+      "foreign_net_3d": 255000,
+      "foreign_net_5d": 327000
     },
     "00662.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 531845,
-      "foreign_net_prev": 2246054,
-      "trust_net": 0,
-      "dealer_net": -6172053,
-      "foreign_net_3d": 1154062,
-      "foreign_net_5d": -1615369
+      "date": "2026-12-08",
+      "foreign_net": 851890,
+      "foreign_net_prev": 1896336,
+      "trust_net": 57000,
+      "dealer_net": -200819,
+      "foreign_net_3d": 2713204,
+      "foreign_net_5d": 5491103
     },
     "00663L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 621010,
-      "foreign_net_prev": 410000,
+      "date": "2026-12-08",
+      "foreign_net": 342010,
+      "foreign_net_prev": -310000,
       "trust_net": 0,
-      "dealer_net": -241726,
-      "foreign_net_3d": 504010,
-      "foreign_net_5d": 944010
+      "dealer_net": -583436,
+      "foreign_net_3d": -520990,
+      "foreign_net_5d": 510020
     },
     "00665L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -461000,
-      "foreign_net_prev": -472000,
+      "date": "2026-12-08",
+      "foreign_net": 210000,
+      "foreign_net_prev": 233000,
       "trust_net": 0,
-      "dealer_net": -3654584,
-      "foreign_net_3d": -1140000,
-      "foreign_net_5d": -1105000
+      "dealer_net": 177129,
+      "foreign_net_3d": 476000,
+      "foreign_net_5d": -457000
     },
     "00670L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 34000,
-      "foreign_net_prev": 4000,
+      "date": "2026-12-08",
+      "foreign_net": 24000,
+      "foreign_net_prev": 31000,
       "trust_net": 0,
-      "dealer_net": -367503,
-      "foreign_net_3d": 47000,
-      "foreign_net_5d": 20000
+      "dealer_net": -430612,
+      "foreign_net_3d": 25000,
+      "foreign_net_5d": 63000
     },
     "00685L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 9791200,
-      "foreign_net_prev": 13040050,
+      "date": "2026-12-08",
+      "foreign_net": -25101900,
+      "foreign_net_prev": 1895221,
       "trust_net": 0,
-      "dealer_net": 91324076,
-      "foreign_net_3d": 18456150,
-      "foreign_net_5d": 30527136
+      "dealer_net": -38971046,
+      "foreign_net_3d": -28737717,
+      "foreign_net_5d": -5906467
     },
     "00692.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 7000,
-      "foreign_net_prev": 8093,
-      "trust_net": 0,
-      "dealer_net": 222875,
-      "foreign_net_3d": 107463,
-      "foreign_net_5d": 362463
+      "date": "2026-12-08",
+      "foreign_net": 30000,
+      "foreign_net_prev": -104980,
+      "trust_net": -25000,
+      "dealer_net": -44600,
+      "foreign_net_3d": -74980,
+      "foreign_net_5d": -59887
     },
     "00708L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 122000,
-      "foreign_net_prev": -104000,
+      "date": "2026-12-08",
+      "foreign_net": -195000,
+      "foreign_net_prev": 236000,
       "trust_net": 0,
-      "dealer_net": -1696,
-      "foreign_net_3d": 144000,
-      "foreign_net_5d": -84000
+      "dealer_net": -251495,
+      "foreign_net_3d": 121000,
+      "foreign_net_5d": 139000
     },
     "00713.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 199013,
-      "foreign_net_prev": 33088,
-      "trust_net": 0,
-      "dealer_net": -294463,
-      "foreign_net_3d": 266344,
-      "foreign_net_5d": 414077
+      "date": "2026-12-08",
+      "foreign_net": 111124,
+      "foreign_net_prev": -628448,
+      "trust_net": 346000,
+      "dealer_net": -1565972,
+      "foreign_net_3d": -958726,
+      "foreign_net_5d": -726625
     },
     "00715L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -133000,
-      "foreign_net_prev": 91000,
+      "date": "2026-12-08",
+      "foreign_net": 147000,
+      "foreign_net_prev": 263057,
       "trust_net": 0,
-      "dealer_net": 259863,
-      "foreign_net_3d": -86000,
-      "foreign_net_5d": 137000
+      "dealer_net": -643981,
+      "foreign_net_3d": 587057,
+      "foreign_net_5d": 545057
     },
     "00731.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -17000,
-      "foreign_net_prev": 12000,
+      "date": "2026-12-08",
+      "foreign_net": 39000,
+      "foreign_net_prev": -27000,
       "trust_net": 0,
-      "dealer_net": 26345,
-      "foreign_net_3d": -7999,
-      "foreign_net_5d": -163990
+      "dealer_net": -31821,
+      "foreign_net_3d": -1000,
+      "foreign_net_5d": -6000
     },
     "00733.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 99000,
-      "foreign_net_prev": -101913,
+      "date": "2026-12-08",
+      "foreign_net": 41000,
+      "foreign_net_prev": -119100,
       "trust_net": 0,
-      "dealer_net": 5413,
-      "foreign_net_3d": 226219,
-      "foreign_net_5d": 461219
+      "dealer_net": -55153,
+      "foreign_net_3d": -94100,
+      "foreign_net_5d": -97013
     },
     "00735.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 398011,
-      "foreign_net_prev": 139011,
+      "date": "2026-12-08",
+      "foreign_net": -50990,
+      "foreign_net_prev": -60000,
       "trust_net": 0,
-      "dealer_net": 10968,
-      "foreign_net_3d": 521016,
-      "foreign_net_5d": 301581
+      "dealer_net": 41609,
+      "foreign_net_3d": -610990,
+      "foreign_net_5d": -73968
     },
     "00753L.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 0,
-      "foreign_net_prev": -828000,
+      "date": "2026-12-08",
+      "foreign_net": 1656000,
+      "foreign_net_prev": 1178000,
       "trust_net": 0,
-      "dealer_net": -9610943,
-      "foreign_net_3d": -1317000,
-      "foreign_net_5d": -1143000
+      "dealer_net": -174091,
+      "foreign_net_3d": 2410000,
+      "foreign_net_5d": 1582000
     },
     "00757.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 534044,
-      "foreign_net_prev": 741045,
+      "date": "2026-12-08",
+      "foreign_net": 39000,
+      "foreign_net_prev": 37094,
       "trust_net": 0,
-      "dealer_net": 1057920,
-      "foreign_net_3d": 1289104,
-      "foreign_net_5d": 992227
+      "dealer_net": -78247,
+      "foreign_net_3d": 690228,
+      "foreign_net_5d": 1965317
     },
     "00770.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 69000,
-      "foreign_net_prev": -47063,
+      "date": "2026-12-08",
+      "foreign_net": 19000,
+      "foreign_net_prev": 222111,
       "trust_net": 0,
-      "dealer_net": -493796,
-      "foreign_net_3d": 3934,
-      "foreign_net_5d": 804
+      "dealer_net": 78320,
+      "foreign_net_3d": 9034,
+      "foreign_net_5d": 30971
     },
     "00830.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 8420467,
-      "foreign_net_prev": 5009442,
+      "date": "2026-12-08",
+      "foreign_net": 161394,
+      "foreign_net_prev": -478015,
       "trust_net": 0,
-      "dealer_net": 291997,
-      "foreign_net_3d": 14461515,
-      "foreign_net_5d": 13004331
+      "dealer_net": -2365214,
+      "foreign_net_3d": 2985849,
+      "foreign_net_5d": 16415758
     },
     "00850.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 116030,
-      "foreign_net_prev": -9865,
-      "trust_net": 0,
-      "dealer_net": -16294,
-      "foreign_net_3d": 124189,
-      "foreign_net_5d": 145195
+      "date": "2026-12-08",
+      "foreign_net": 13026,
+      "foreign_net_prev": -105946,
+      "trust_net": 20000,
+      "dealer_net": -141648,
+      "foreign_net_3d": -87920,
+      "foreign_net_5d": 18245
     },
     "00852L.TW": {
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "foreign_net": 0,
       "foreign_net_prev": 0,
       "trust_net": 0,
-      "dealer_net": 4092,
+      "dealer_net": 18000,
       "foreign_net_3d": 0,
       "foreign_net_5d": 0
     },
     "00858.TWO": {
-      "date": "2026-12-03",
-      "foreign_net": 7000,
-      "foreign_net_prev": 7040,
+      "date": "2026-12-08",
+      "foreign_net": -11960,
+      "foreign_net_prev": 89040,
       "trust_net": 0,
-      "dealer_net": -76596,
-      "foreign_net_3d": -3933,
-      "foreign_net_5d": 334107
+      "dealer_net": -77479,
+      "foreign_net_3d": -124860,
+      "foreign_net_5d": -110820
     },
     "00878.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 4166991,
-      "foreign_net_prev": -751875,
+      "date": "2026-12-08",
+      "foreign_net": 2421754,
+      "foreign_net_prev": 522578,
       "trust_net": 0,
-      "dealer_net": -13151166,
-      "foreign_net_3d": -162271,
-      "foreign_net_5d": 22410
+      "dealer_net": -17694231,
+      "foreign_net_3d": -2790787,
+      "foreign_net_5d": 624329
     },
     "00881.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 1092932,
-      "foreign_net_prev": 992916,
+      "date": "2026-12-08",
+      "foreign_net": 646916,
+      "foreign_net_prev": -2618105,
       "trust_net": 0,
-      "dealer_net": 4444964,
-      "foreign_net_3d": 5652607,
-      "foreign_net_5d": 7094145
+      "dealer_net": -2510548,
+      "foreign_net_3d": -5294400,
+      "foreign_net_5d": -3208552
     },
     "00885.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 229200,
-      "foreign_net_prev": 445000,
+      "date": "2026-12-08",
+      "foreign_net": 243000,
+      "foreign_net_prev": -77000,
       "trust_net": 0,
-      "dealer_net": -1342711,
-      "foreign_net_3d": 932456,
-      "foreign_net_5d": 1393456
+      "dealer_net": 317466,
+      "foreign_net_3d": 72000,
+      "foreign_net_5d": 746200
     },
     "00888.TWO": {
-      "date": "2026-12-03",
-      "foreign_net": 243300,
-      "foreign_net_prev": -261550,
+      "date": "2026-12-08",
+      "foreign_net": -71000,
+      "foreign_net_prev": -274924,
       "trust_net": 0,
-      "dealer_net": 305010,
-      "foreign_net_3d": -424250,
-      "foreign_net_5d": 306940
+      "dealer_net": -88703,
+      "foreign_net_3d": -921824,
+      "foreign_net_5d": -940074
     },
     "00891.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 1429050,
-      "foreign_net_prev": 259101,
+      "date": "2026-12-08",
+      "foreign_net": 298219,
+      "foreign_net_prev": -625293,
       "trust_net": 0,
-      "dealer_net": 63043,
-      "foreign_net_3d": 6027527,
-      "foreign_net_5d": 14107884
+      "dealer_net": -1182286,
+      "foreign_net_3d": -389922,
+      "foreign_net_5d": 1298229
     },
     "00893.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 1101000,
-      "foreign_net_prev": -281000,
+      "date": "2026-12-08",
+      "foreign_net": 387000,
+      "foreign_net_prev": 112000,
       "trust_net": 0,
-      "dealer_net": -911607,
-      "foreign_net_3d": 1254000,
-      "foreign_net_5d": 846000
+      "dealer_net": -402014,
+      "foreign_net_3d": 154000,
+      "foreign_net_5d": 974000
     },
     "00895.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 46000,
-      "foreign_net_prev": 98200,
+      "date": "2026-12-08",
+      "foreign_net": 270000,
+      "foreign_net_prev": 253000,
       "trust_net": 0,
-      "dealer_net": -135430,
-      "foreign_net_3d": 145700,
-      "foreign_net_5d": 38700
+      "dealer_net": -253330,
+      "foreign_net_3d": 369000,
+      "foreign_net_5d": 513200
     },
     "00905.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 222000,
-      "foreign_net_prev": -66000,
+      "date": "2026-12-08",
+      "foreign_net": 50015,
+      "foreign_net_prev": -38000,
       "trust_net": 0,
-      "dealer_net": 428733,
-      "foreign_net_3d": 400000,
-      "foreign_net_5d": 565044
+      "dealer_net": -155393,
+      "foreign_net_3d": -321985,
+      "foreign_net_5d": -165985
     },
     "00907.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -21887,
-      "foreign_net_prev": -42000,
+      "date": "2026-12-08",
+      "foreign_net": -40000,
+      "foreign_net_prev": -210000,
       "trust_net": 0,
-      "dealer_net": -86164,
-      "foreign_net_3d": 61113,
-      "foreign_net_5d": 176113
+      "dealer_net": -42978,
+      "foreign_net_3d": -186000,
+      "foreign_net_5d": -249887
     },
     "00909.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 23000,
-      "foreign_net_prev": -201000,
+      "date": "2026-12-08",
+      "foreign_net": -108500,
+      "foreign_net_prev": -123000,
       "trust_net": 0,
-      "dealer_net": -79647,
-      "foreign_net_3d": 243400,
-      "foreign_net_5d": 125775
+      "dealer_net": -242292,
+      "foreign_net_3d": -220150,
+      "foreign_net_5d": -398150
     },
     "00910.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -56000,
-      "foreign_net_prev": -187000,
+      "date": "2026-12-08",
+      "foreign_net": -268000,
+      "foreign_net_prev": -65000,
       "trust_net": 0,
-      "dealer_net": 147000,
-      "foreign_net_3d": -281000,
-      "foreign_net_5d": -38092
+      "dealer_net": 259437,
+      "foreign_net_3d": -649000,
+      "foreign_net_5d": -892000
     },
     "00911.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 51000,
-      "foreign_net_prev": -163,
+      "date": "2026-12-08",
+      "foreign_net": 46009,
+      "foreign_net_prev": -35930,
       "trust_net": 0,
-      "dealer_net": 36784,
-      "foreign_net_3d": 57787,
-      "foreign_net_5d": 225745
+      "dealer_net": -47290,
+      "foreign_net_3d": 17980,
+      "foreign_net_5d": 68817
     },
     "00915.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 465000,
-      "foreign_net_prev": 174100,
+      "date": "2026-12-08",
+      "foreign_net": 1338000,
+      "foreign_net_prev": -1016000,
       "trust_net": 0,
-      "dealer_net": 579437,
-      "foreign_net_3d": 688930,
-      "foreign_net_5d": 683930
+      "dealer_net": 508094,
+      "foreign_net_3d": 669000,
+      "foreign_net_5d": 1308100
     },
     "00918.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -6591805,
-      "foreign_net_prev": -1522176,
+      "date": "2026-12-08",
+      "foreign_net": -793514,
+      "foreign_net_prev": -19733931,
       "trust_net": 0,
-      "dealer_net": -15399924,
-      "foreign_net_3d": -9462971,
-      "foreign_net_5d": -13425760
+      "dealer_net": -13528480,
+      "foreign_net_3d": -27574028,
+      "foreign_net_5d": -35688009
     },
     "00919.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -4472093,
-      "foreign_net_prev": -23411461,
+      "date": "2026-12-08",
+      "foreign_net": 2010027,
+      "foreign_net_prev": -14388304,
       "trust_net": 0,
-      "dealer_net": -79025660,
-      "foreign_net_3d": -60658632,
-      "foreign_net_5d": -64521614
+      "dealer_net": -47150513,
+      "foreign_net_3d": -48577419,
+      "foreign_net_5d": -76460973
     },
     "00921.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 1000,
-      "foreign_net_prev": -131000,
+      "date": "2026-12-08",
+      "foreign_net": 76000,
+      "foreign_net_prev": -10000,
       "trust_net": 0,
-      "dealer_net": -76168,
-      "foreign_net_3d": -189000,
-      "foreign_net_5d": -204000
+      "dealer_net": -94877,
+      "foreign_net_3d": 57000,
+      "foreign_net_5d": -73000
     },
     "00922.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 509000,
-      "foreign_net_prev": 3753170,
+      "date": "2026-12-08",
+      "foreign_net": -877780,
+      "foreign_net_prev": -3021382,
       "trust_net": 0,
-      "dealer_net": -13258,
-      "foreign_net_3d": 2610170,
-      "foreign_net_5d": 4932628
+      "dealer_net": -2146539,
+      "foreign_net_3d": -6666433,
+      "foreign_net_5d": -2404263
     },
     "00923.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 317141,
-      "foreign_net_prev": -62985,
+      "date": "2026-12-08",
+      "foreign_net": 210345,
+      "foreign_net_prev": 312156,
       "trust_net": 0,
-      "dealer_net": -91143,
-      "foreign_net_3d": 228166,
-      "foreign_net_5d": -144824
+      "dealer_net": -1441731,
+      "foreign_net_3d": 264699,
+      "foreign_net_5d": 518855
     },
     "00924.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 400031,
-      "foreign_net_prev": -255746,
+      "date": "2026-12-08",
+      "foreign_net": 122065,
+      "foreign_net_prev": 247031,
       "trust_net": 0,
-      "dealer_net": -674701,
-      "foreign_net_3d": 182413,
-      "foreign_net_5d": 87313
+      "dealer_net": -145961,
+      "foreign_net_3d": -694634,
+      "foreign_net_5d": -550349
     },
     "00926.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -34000,
-      "foreign_net_prev": -41900,
+      "date": "2026-12-08",
+      "foreign_net": 0,
+      "foreign_net_prev": 71000,
       "trust_net": 0,
-      "dealer_net": -270971,
-      "foreign_net_3d": -236900,
-      "foreign_net_5d": -833700
+      "dealer_net": -158246,
+      "foreign_net_3d": 1790000,
+      "foreign_net_5d": 1714100
     },
     "00929.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 1221576,
-      "foreign_net_prev": -4997569,
+      "date": "2026-12-08",
+      "foreign_net": 2000158,
+      "foreign_net_prev": 237017,
       "trust_net": 0,
-      "dealer_net": -3520316,
-      "foreign_net_3d": -4808451,
-      "foreign_net_5d": -4922781
+      "dealer_net": -5630151,
+      "foreign_net_3d": 227305,
+      "foreign_net_5d": -3548688
     },
     "00934.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -239000,
-      "foreign_net_prev": -273000,
+      "date": "2026-12-08",
+      "foreign_net": 306000,
+      "foreign_net_prev": 349000,
       "trust_net": 0,
-      "dealer_net": 180073,
-      "foreign_net_3d": 249282,
-      "foreign_net_5d": 967382
+      "dealer_net": 260886,
+      "foreign_net_3d": 33400,
+      "foreign_net_5d": -478600
     },
     "00935.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 703520,
-      "foreign_net_prev": -770636,
-      "trust_net": 4470000,
-      "dealer_net": -3701898,
-      "foreign_net_3d": -2545396,
-      "foreign_net_5d": -1482453
+      "date": "2026-12-08",
+      "foreign_net": -73000,
+      "foreign_net_prev": -477307,
+      "trust_net": 476000,
+      "dealer_net": -2000468,
+      "foreign_net_3d": -1215749,
+      "foreign_net_5d": -1282865
     },
     "00936.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -16000,
-      "foreign_net_prev": -433000,
+      "date": "2026-12-08",
+      "foreign_net": 67000,
+      "foreign_net_prev": 25000,
       "trust_net": 0,
-      "dealer_net": 434298,
-      "foreign_net_3d": -228000,
-      "foreign_net_5d": 806000
+      "dealer_net": 155914,
+      "foreign_net_3d": 153000,
+      "foreign_net_5d": -296000
     },
     "00939.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 146000,
-      "foreign_net_prev": -192998,
+      "date": "2026-12-08",
+      "foreign_net": 63261,
+      "foreign_net_prev": -164975,
       "trust_net": 0,
-      "dealer_net": 273896,
-      "foreign_net_3d": -6922,
-      "foreign_net_5d": -270953
+      "dealer_net": -394317,
+      "foreign_net_3d": -11712,
+      "foreign_net_5d": -58710
     },
     "00940.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 2707106,
-      "foreign_net_prev": -33005,
+      "date": "2026-12-08",
+      "foreign_net": 4899300,
+      "foreign_net_prev": -1821000,
       "trust_net": 0,
-      "dealer_net": 2711075,
-      "foreign_net_3d": 4656956,
-      "foreign_net_5d": 10144061
+      "dealer_net": -49261,
+      "foreign_net_3d": -200590,
+      "foreign_net_5d": 2473511
     },
     "00946.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 100600,
-      "foreign_net_prev": -68957,
+      "date": "2026-12-08",
+      "foreign_net": 502009,
+      "foreign_net_prev": 47000,
       "trust_net": 0,
-      "dealer_net": 345809,
-      "foreign_net_3d": -59357,
-      "foreign_net_5d": 1447643
+      "dealer_net": 71689,
+      "foreign_net_3d": 719009,
+      "foreign_net_5d": 750652
     },
     "00951.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 290000,
-      "foreign_net_prev": 2200000,
+      "date": "2026-12-08",
+      "foreign_net": -79000,
+      "foreign_net_prev": -631000,
       "trust_net": 0,
-      "dealer_net": -220120,
-      "foreign_net_3d": 3406089,
-      "foreign_net_5d": 4799129
+      "dealer_net": -441299,
+      "foreign_net_3d": -1767320,
+      "foreign_net_5d": 722680
     },
     "00954.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 114000,
-      "foreign_net_prev": 1677000,
+      "date": "2026-12-08",
+      "foreign_net": 275000,
+      "foreign_net_prev": 388000,
       "trust_net": 0,
-      "dealer_net": 907485,
-      "foreign_net_3d": 3792070,
-      "foreign_net_5d": 6236070
+      "dealer_net": -236846,
+      "foreign_net_3d": -534000,
+      "foreign_net_5d": 1257000
     },
     "00955.TWO": {
-      "date": "2026-12-03",
-      "foreign_net": 146000,
-      "foreign_net_prev": -691985,
+      "date": "2026-12-08",
+      "foreign_net": 198600,
+      "foreign_net_prev": 16000,
       "trust_net": 0,
-      "dealer_net": 301789,
-      "foreign_net_3d": -570924,
-      "foreign_net_5d": -521924
+      "dealer_net": -177778,
+      "foreign_net_3d": 447600,
+      "foreign_net_5d": -98385
     },
     "009800.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -22773,
-      "foreign_net_prev": 26000,
+      "date": "2026-12-08",
+      "foreign_net": 40100,
+      "foreign_net_prev": 112100,
       "trust_net": 0,
-      "dealer_net": 83018,
-      "foreign_net_3d": -114773,
-      "foreign_net_5d": -101773
+      "dealer_net": -232800,
+      "foreign_net_3d": 123300,
+      "foreign_net_5d": 126527
     },
     "00980A.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 3107000,
-      "foreign_net_prev": -567945,
-      "trust_net": -403000,
-      "dealer_net": -732580,
-      "foreign_net_3d": 2005055,
-      "foreign_net_5d": 3961085
+      "date": "2026-12-08",
+      "foreign_net": 847000,
+      "foreign_net_prev": -1311000,
+      "trust_net": 0,
+      "dealer_net": -772732,
+      "foreign_net_3d": -3107000,
+      "foreign_net_5d": -567945
     },
     "009815.TWO": {
-      "date": "2026-12-03",
-      "foreign_net": -276900,
-      "foreign_net_prev": 436000,
+      "date": "2026-12-08",
+      "foreign_net": -215000,
+      "foreign_net_prev": 391000,
       "trust_net": 0,
-      "dealer_net": 615120,
-      "foreign_net_3d": 592150,
-      "foreign_net_5d": 380150
+      "dealer_net": 294926,
+      "foreign_net_3d": -42500,
+      "foreign_net_5d": 116600
     },
     "009819.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 2624000,
-      "foreign_net_prev": 439000,
+      "date": "2026-12-08",
+      "foreign_net": 625000,
+      "foreign_net_prev": 200000,
       "trust_net": 0,
-      "dealer_net": -1709795,
-      "foreign_net_3d": 3064000,
-      "foreign_net_5d": 3184000
+      "dealer_net": -678377,
+      "foreign_net_3d": 1015000,
+      "foreign_net_5d": 4078000
     },
     "00981A.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 77208742,
-      "foreign_net_prev": 39333152,
+      "date": "2026-12-08",
+      "foreign_net": -19819569,
+      "foreign_net_prev": -71994749,
       "trust_net": 0,
-      "dealer_net": 18461765,
-      "foreign_net_3d": 172595768,
-      "foreign_net_5d": 253763947
+      "dealer_net": -10654886,
+      "foreign_net_3d": -35079408,
+      "foreign_net_5d": 81462486
     },
     "00988A.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 11565300,
-      "foreign_net_prev": 1986479,
+      "date": "2026-12-08",
+      "foreign_net": 1941000,
+      "foreign_net_prev": 6434200,
       "trust_net": 0,
-      "dealer_net": -3604000,
-      "foreign_net_3d": 12120979,
-      "foreign_net_5d": 13495513
+      "dealer_net": -1145000,
+      "foreign_net_3d": 7060200,
+      "foreign_net_5d": 20611979
     },
     "00992A.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 12945000,
-      "foreign_net_prev": 7193000,
+      "date": "2026-12-08",
+      "foreign_net": 5905000,
+      "foreign_net_prev": -26900800,
       "trust_net": 0,
-      "dealer_net": -617384,
-      "foreign_net_3d": 43645180,
-      "foreign_net_5d": 48071561
+      "dealer_net": -10107190,
+      "foreign_net_3d": -45425800,
+      "foreign_net_5d": -25287800
     },
     "2317.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 6478204,
-      "foreign_net_prev": 815912,
-      "trust_net": -29000,
-      "dealer_net": 578148,
-      "foreign_net_3d": 12563766,
-      "foreign_net_5d": 24807021
+      "date": "2026-12-08",
+      "foreign_net": 2483236,
+      "foreign_net_prev": -1252164,
+      "trust_net": 209574,
+      "dealer_net": 766323,
+      "foreign_net_3d": 762078,
+      "foreign_net_5d": 8056194
     },
     "2330.TW": {
-      "date": "2026-12-03",
-      "foreign_net": -655827,
-      "foreign_net_prev": 6172426,
-      "trust_net": -444234,
-      "dealer_net": 58750,
-      "foreign_net_3d": 4367224,
-      "foreign_net_5d": -679552
+      "date": "2026-12-08",
+      "foreign_net": -11325997,
+      "foreign_net_prev": -3972145,
+      "trust_net": -184421,
+      "dealer_net": 911035,
+      "foreign_net_3d": -22146159,
+      "foreign_net_5d": -16629560
     },
     "2454.TW": {
-      "date": "2026-12-03",
-      "foreign_net": 142791,
-      "foreign_net_prev": -1119911,
-      "trust_net": -43500,
-      "dealer_net": 195009,
-      "foreign_net_3d": 242734,
-      "foreign_net_5d": 1334300
+      "date": "2026-12-08",
+      "foreign_net": -543078,
+      "foreign_net_prev": 601963,
+      "trust_net": 63536,
+      "dealer_net": 109894,
+      "foreign_net_3d": -792756,
+      "foreign_net_5d": -1769876
     },
     "6026.TWO": {
-      "date": "2026-12-03",
-      "foreign_net": 55000,
-      "foreign_net_prev": -688000,
-      "trust_net": -5000,
+      "date": "2026-12-08",
+      "foreign_net": 190261,
+      "foreign_net_prev": 6000,
+      "trust_net": -3000,
       "dealer_net": 0,
-      "foreign_net_3d": -762625,
-      "foreign_net_5d": -1200922
+      "foreign_net_3d": 120261,
+      "foreign_net_5d": -512739
     }
   }
 }
